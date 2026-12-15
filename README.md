@@ -1,22 +1,33 @@
-# Simulador de Conta Bancária em C++
+# Simulador de conta bancária
 
-## Descrição
+**Português** · [English](README.en.md)
 
-Este projeto é um simulador básico de conta bancária desenvolvido em C++. Permite criar contas com identificação única, realizar depósitos, saques, transferências e consultar o saldo, dados da conta e histórico de transações com registro automático de datas.
+Simulador de conta bancária para o terminal, feito em C++ para praticar orientação a objetos.
+
+![C++ 17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 
 ## Funcionalidades
 
-- Criar conta com ID aleatório;
-- Depositar valores positivos;
-- Sacar valores, respeitando o saldo disponível;
-- Fazer transferências para outras contas (simulado com IDs);
-- Consultar saldo e dados da conta;
-- Visualizar histórico de até 30 transações, com data e tipo de operação.
+- Cria contas com ID aleatório
+- Faz depósitos, saques e transferências, respeitando o saldo
+- Mostra o saldo e os dados da conta
+- Guarda o histórico de até 30 transações, com data e tipo
+- Salva cada conta em um arquivo `conta_<id>.txt` e permite acessá-la depois
 
-## Tecnologias e Conceitos
+## Como executar
 
-- Linguagem: C++;
-- Programação Orientada a Objetos (POO);
-- Manipulação de strings e datas;
-- Geração de números aleatórios;
-- Controle de fluxo e validação de entradas.
+```bash
+git clone https://github.com/maria-brito15/simulador-conta-bancaria.git
+cd simulador-conta-bancaria
+```
+
+```bash
+g++ -std=c++17 -o simulador simuladorBancario.cpp
+./simulador
+```
+
+É preciso ter um compilador com suporte a C++17.
+
+---
+
+Desenvolvido por [Maria Brito](https://mariabdev.netlify.app/)
