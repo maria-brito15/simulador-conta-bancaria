@@ -30,4 +30,4 @@ You need a compiler with C++17 support.
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)

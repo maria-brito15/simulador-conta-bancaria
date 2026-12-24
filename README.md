@@ -30,4 +30,4 @@ g++ -std=c++17 -o simulador simuladorBancario.cpp
 
 ---
 
-Desenvolvido por [Maria Brito](https://mariabdev.netlify.app/)
+Desenvolvido por [Maria Brito](https://dudabrito.netlify.app/)
